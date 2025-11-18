@@ -1,5 +1,6 @@
 import { Routes } from '@angular/router';
 
+<<<<<<< HEAD
 // --- Tarea de Janeli (Completada) ---
 import { AppLayoutComponent } from './components/app-layout/app-layout'; // <-- Corregido
 
@@ -46,3 +47,6 @@ export const routes: Routes = [
     // --- Redirección ---
     { path: '**', redirectTo: 'login' }
 ];
+=======
+export const routes: Routes = [];
+>>>>>>> 5c80fd5065c07127e460441d0cb4ffb190dbbbd9

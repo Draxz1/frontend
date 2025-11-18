@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -10,3 +11,6 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
+=======
+/* You can add global styles to this file, and also import other style files */
+>>>>>>> 5c80fd5065c07127e460441d0cb4ffb190dbbbd9
