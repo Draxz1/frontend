@@ -1,0 +1,6 @@
+/* Estilo "Apple" para el enlace activo */
+.apple-active {
+  background-color: #2563eb; /* Este es 'bg-blue-600' de Tailwind */
+  color: white;
+  font-weight: 600; /* semi-bold */
+}
